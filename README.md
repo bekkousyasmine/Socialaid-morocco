@@ -1,5 +1,7 @@
 # SocialAid-morocco
 
+
+## Project Description
 SocialAid Morocco is a database project developed using Oracle SQL. The idea is to create a simple system to manage social assistance in Morocco.
 
 The project focuses on households that may need financial help. It allows us to store information about households and their members, evaluate households, manage their requests for assistance, and follow the payments they receive.
